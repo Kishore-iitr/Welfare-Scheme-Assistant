@@ -1,0 +1,5 @@
+streamlit
+openai
+python-dotenv
+llama-cpp-python
+twilio

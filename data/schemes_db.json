@@ -1,0 +1,163 @@
+[
+  {
+    "id": "pm_kisan",
+    "name": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+    "description": "A central sector scheme providing income support of Rs. 6,000 per year to all landholding farmer families.",
+    "eligibility_criteria": [
+      "Must be a landholding farmer family (husband, wife, and minor children).",
+      "Must have cultivable land in their name.",
+      "Must not be an institutional landholder.",
+      "Must not hold high constitutional posts, be a government employee (excluding Multi Tasking Staff / Class IV / Group D), or pay income tax."
+    ],
+    "benefits": [
+      "Financial benefit of Rs. 6,000 per year, payable in three equal installments of Rs. 2,000 each every four months."
+    ],
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account Details (linked to Aadhaar)",
+      "Land Ownership Records (Khatauni)"
+    ],
+    "application_process": "Apply through the official PM-KISAN portal (pmkisan.gov.in), Common Service Centres (CSCs), or state nodal officers."
+  },
+  {
+    "id": "ayushman_bharat",
+    "name": "Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (AB-PMJAY)",
+    "description": "A national public health insurance fund aiming to provide free access to health insurance coverage for low income earners.",
+    "eligibility_criteria": [
+      "Households listed in the Socio-Economic Caste Census (SECC) 2011 for rural and urban areas.",
+      "Rural families with no adult male member, SC/ST households, landless households deriving major part of income from manual casual labour.",
+      "Urban families belonging to identified occupational categories (e.g., rag picker, domestic worker, street vendor)."
+    ],
+    "benefits": [
+      "Health insurance cover of up to Rs. 5 lakhs per family per year for secondary and tertiary care hospitalization."
+    ],
+    "required_documents": [
+      "Aadhaar Card",
+      "Ration Card",
+      "Mobile Number"
+    ],
+    "application_process": "Eligibility can be checked online on the Mera PMJAY portal (mera.pmjay.gov.in) or by visiting an empaneled hospital / CSC to get an Ayushman Card."
+  },
+  {
+    "id": "mgnrega",
+    "name": "Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA)",
+    "description": "An Indian labour law and social security measure that aims to guarantee the 'right to work' in rural areas.",
+    "eligibility_criteria": [
+      "Must be a citizen of India.",
+      "Job seeker must be 18 years of age or older.",
+      "Applicant must reside in a rural area.",
+      "Applicant must volunteer for unskilled manual work."
+    ],
+    "benefits": [
+      "Guarantees 100 days of wage employment in a financial year to a rural household whose adult members volunteer to do unskilled manual work."
+    ],
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank/Post Office Account Details",
+      "Passport size photograph"
+    ],
+    "application_process": "Apply for a Job Card at the local Gram Panchayat verbally or in writing."
+  },
+  {
+    "id": "pmay_g",
+    "name": "Pradhan Mantri Awaas Yojana - Gramin (PMAY-G)",
+    "description": "A housing scheme aiming to provide a pucca house with basic amenities to all houseless households and households living in kutcha and dilapidated house in rural areas.",
+    "eligibility_criteria": [
+      "Houseless families or families living in zero, one or two room houses with kutcha walls and kutcha roof.",
+      "Households without literate adults above 25 years.",
+      "Households without an adult male member between 16 to 59 years.",
+      "Landless households deriving major part of their income from manual casual labour."
+    ],
+    "benefits": [
+      "Financial assistance of Rs. 1.20 lakh in plains and Rs. 1.30 lakh in hilly states, difficult areas, and IAP districts for house construction."
+    ],
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Account details",
+      "Job Card number (MGNREGA)",
+      "Swachh Bharat Mission (SBM) number"
+    ],
+    "application_process": "Beneficiaries are selected through SECC 2011 parameters. Selected beneficiaries will be approached by Gram Panchayat."
+  },
+  {
+    "id": "pmuy",
+    "name": "Pradhan Mantri Ujjwala Yojana (PMUY)",
+    "description": "A scheme to distribute free LPG connections to women of BPL families.",
+    "eligibility_criteria": [
+      "Applicant must be a woman above 18 years of age.",
+      "Applicant must belong to a BPL (Below Poverty Line) household.",
+      "No one else in the household should have an LPG connection.",
+      "Must fall under categories like SECC 2011, SC/ST households, PMAY, AAY, Tea and Ex-Tea Garden tribes, Forest Dwellers."
+    ],
+    "benefits": [
+      "Cash assistance for PMUY connections is provided by the Government of India - Rs. 1600 for a 14.2 kg cylinder."
+    ],
+    "required_documents": [
+      "Aadhaar Card",
+      "Ration Card",
+      "Bank Account Details",
+      "Passport size photograph"
+    ],
+    "application_process": "Apply offline by filling up the application form at the nearest LPG distributor."
+  },
+  {
+    "id": "ssy",
+    "name": "Sukanya Samriddhi Yojana (SSY)",
+    "description": "A government-backed savings scheme targeted at the parents of girl children, to encourage them to build a fund for the future education and marriage of their female child.",
+    "eligibility_criteria": [
+      "The account can be opened by the natural or legal guardian in the name of a girl child.",
+      "The age of the girl child must be 10 years or less at the time of opening the account.",
+      "Only one account is allowed per girl child, and a maximum of two accounts for a family (three in case of twins/triplets)."
+    ],
+    "benefits": [
+      "Attractive interest rate (tax-free).",
+      "Tax deduction benefits under Section 80C of the Income Tax Act.",
+      "Maturity amount is completely tax-free."
+    ],
+    "required_documents": [
+      "Birth certificate of the girl child",
+      "Identity and address proof of the guardian (Aadhaar, PAN, etc.)",
+      "Photograph of the guardian and the child"
+    ],
+    "application_process": "Can be opened at any post office or authorized branches of commercial banks."
+  },
+  {
+    "id": "pm_svanidhi",
+    "name": "PM Street Vendor's AtmaNirbhar Nidhi (PM SVANidhi)",
+    "description": "A special micro-credit facility to provide affordable loans to street vendors.",
+    "eligibility_criteria": [
+      "Street vendors engaged in vending in urban areas on or before March 24, 2020.",
+      "Vendors with a Certificate of Vending/Identity Card issued by Urban Local Bodies (ULBs)."
+    ],
+    "benefits": [
+      "Working capital loan up to Rs. 10,000 for 1st tranche, Rs. 20,000 for 2nd tranche, and Rs. 50,000 for 3rd tranche.",
+      "Interest subsidy of 7% per annum on regular repayment.",
+      "Cashback up to Rs. 1,200 per annum on undertaking prescribed digital transactions."
+    ],
+    "required_documents": [
+      "Aadhaar Card",
+      "Voter ID Card",
+      "Certificate of Vending / Letter of Recommendation from ULB"
+    ],
+    "application_process": "Apply online at the PM SVANidhi portal (pmsvanidhi.mohua.gov.in) or via the mobile app."
+  },
+  {
+    "id": "nsap",
+    "name": "National Social Assistance Programme (NSAP) - Old Age Pension",
+    "description": "A welfare programme aiming to provide support to aged persons, widows, disabled persons and bereaved families on death of primary breadwinner, belonging to BPL households.",
+    "eligibility_criteria": [
+      "Applicant must be 60 years or higher.",
+      "Applicant must belong to a Below Poverty Line (BPL) household."
+    ],
+    "benefits": [
+      "Monthly pension of Rs. 200 for persons aged 60-79 years, and Rs. 500 for persons aged 80 years and above (Central contribution). States often add their own contribution."
+    ],
+    "required_documents": [
+      "Age proof certificate",
+      "BPL Card / Income Certificate",
+      "Aadhaar Card",
+      "Bank / Post Office account details"
+    ],
+    "application_process": "Applications are submitted to the Gram Panchayat / Municipality, followed by verification by the Block Development Officer (BDO) / Executive Officer."
+  }
+]
